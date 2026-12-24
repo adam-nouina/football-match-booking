@@ -2,8 +2,10 @@ import { createRoot } from 'react-dom/client';
 
 function HomePage() {
     return (
-        <main>
-            <h1>Football Match Booking</h1>
+        <main className="min-h-screen bg-slate-50 px-6 py-12 text-slate-950">
+            <h1 className="mx-auto max-w-5xl text-3xl font-bold sm:text-4xl">
+                Football Match Booking
+            </h1>
         </main>
     );
 }
